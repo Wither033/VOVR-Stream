@@ -38,7 +38,7 @@ The engine is reusable from Python. ComfyUI is the default integration.
 
 A separate 37-frame 1080p run used 15 spatial tiles and peaked at 10,611.8 MiB process RAM. Resolution and tiling affect memory requirements independently of duration. See [run records and verification scope](REVIEW.md).
 
-> **Alpha:** The table records real inference with the engine before ComfyUI integration. The node adapter and workflow have passed interface and schema checks; a full queue run inside ComfyUI is pending.
+> **ComfyUI 0.41.0** completed a [six-frame CUDA queue test](review/comfyui-0.1.0.json) with the four pinned weights. The node processed a silent 48 × 32 variable-frame-rate clip in two temporal windows. The returned MP4 decoded at 96 × 64. All six presentation timestamps and the end time matched. The longer runs above measured the engine separately.
 
 ## Quick start
 

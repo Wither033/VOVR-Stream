@@ -4,12 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vovr-stream"
-version = "0.1.0a0"
+version = "0.1.0"
 description = "File-to-file VOVR-Fast streaming inference with a ComfyUI integration"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT AND Apache-2.0"
-license-files = ["LICENSE", "NOTICE.md", "vovr_stream/upstream/LICENSE", "vovr_stream/upstream/licenses/*.txt"]
+license = { text = "MIT AND Apache-2.0" }
 dependencies = ["torch>=2.5", "av>=19.0.1,<20", "numpy>=1.26", "psutil>=5.9", "safetensors>=0.5"]
 
 [project.urls]
@@ -17,7 +16,12 @@ Repository = "https://github.com/Wither033/VOVR-Stream"
 Documentation = "https://github.com/Wither033/VOVR-Stream/blob/main/README.md"
 Issues = "https://github.com/Wither033/VOVR-Stream/issues"
 
+[tool.comfy]
+PublisherId = "wither033"
+DisplayName = "VOVR-Stream"
+
 [tool.setuptools]
+license-files = ["LICENSE", "NOTICE.md", "vovr_stream/upstream/LICENSE", "vovr_stream/upstream/licenses/*.txt"]
 packages = ["vovr_stream", "vovr_stream.upstream"]
 include-package-data = false
 

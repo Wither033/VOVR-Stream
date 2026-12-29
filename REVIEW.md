@@ -49,6 +49,10 @@ RAM and VRAM settings are scheduling estimates rather than system-enforced caps.
 
 ## Integration status
 
-Version 0.1.0-alpha includes package import, source syntax, five simulated host and file-dispatch tests, and the [ComfyUI workflow 1.0 schema](https://docs.comfy.org/specs/workflow_json) validation. A real ComfyUI queue run, cancellation against live inference, and resource sharing with other host models remain to be verified. The real engine measurements above do not constitute a node-level benchmark. Unverified experimental cache compaction, dynamic layer migration and delayed CPU weight expansion are outside this preview.
+ComfyUI 0.41.0 ran `VOVRStreamUpscale` through its local queue API on Windows with an RTX 4060 Ti 8 GB. The prompt used the [example workflow](examples/VOVR-Stream.json) with a silent six-frame clip, `comfy_cuda` and a 4,096 MiB VRAM planning budget. The node verified all four pinned weight hashes and reused the first window’s attention cache in the second window. The host reported zero cached nodes. ComfyUI recorded `success` and returned a path under `output/vovr_stream/`.
+
+Independent decoding confirmed six H.264 frames at 96 × 64 from 48 × 32 input. The variable presentation timestamps and video end time matched exactly. The [queue and media record](review/comfyui-0.1.0.json) identifies the tested source commit, prompt, relative output path and file hashes. Version 0.1.0 keeps the same node and inference code.
+
+Earlier checks covered package import, source syntax, five simulated host and file-dispatch tests, and the [ComfyUI workflow 1.0 schema](https://docs.comfy.org/specs/workflow_json). The short queue test did not cover frontend interaction, audio, long videos, live cancellation or memory sharing with other models. The engine runs above were measured separately. Experimental cache compaction, dynamic layer migration and delayed CPU weight expansion remain excluded.
 
 [Release notes](RELEASE_NOTES.md) · [Model provenance and licenses](NOTICE.md)

@@ -1,6 +1,6 @@
-# VOVR-Stream v0.1.0-alpha
+# VOVR-Stream v0.1.0
 
-The initial preview of VOVR-Stream introduces continuous file-to-file VOVR-Fast inference and a ComfyUI integration.
+This release adds Comfy Registry metadata for `vovr-stream` and verifies the existing VOVR-Fast streaming node in a real ComfyUI queue. Inference code and model weights are unchanged from v0.1.0-alpha.
 
 ## Highlights
 
@@ -11,8 +11,8 @@ The initial preview of VOVR-Stream introduces continuous file-to-file VOVR-Fast 
 
 ## Compatibility
 
-Local fixed-resolution SDR input; H.264 MP4 output. The optional AVC/AAC-LC MP4 cursor is a preview. The default reader uses PyAV.
+The engine accepts local fixed-resolution SDR video and writes H.264 MP4. The optional AVC/AAC-LC MP4 cursor is a preview. The default reader uses PyAV.
 
-The underlying engine has completed real 300-frame, 4,500-frame and short 1080p runs. The ComfyUI interface has passed contract and workflow schema checks, with in-host model execution pending.
+ComfyUI 0.41.0 completed a [CUDA queue test](review/comfyui-0.1.0.json) on six silent variable-frame-rate frames at 2× (48 × 32 → 96 × 64). The returned MP4 decoded with matching presentation timestamps and end time. The 300-frame, 4,500-frame and 37-frame 1080p runs were separate engine tests.
 
 [Documentation](README.md) · [Models](MODELS.md) · [Validation records](REVIEW.md) · [License notices](NOTICE.md)

@@ -1,0 +1,82 @@
+{
+  "source_commit": "81003e4a401fbbe6e092e37fff2c0d7335dc9d67",
+  "comfyui": "0.41.0",
+  "python": "3.13.11",
+  "pytorch": "2.13.0+cu130",
+  "device": "NVIDIA GeForce RTX 4060 Ti 8 GB",
+  "weights_revision": "12b7adf52243f209a98a4521a130ddbdb971bc1d",
+  "weights_verified": 4,
+  "workflow": "examples/VOVR-Stream.json",
+  "prompt_id": "971b6189-d711-42c4-9e28-b9c9a42ff9b6",
+  "node_id": "1",
+  "node": {
+    "class_type": "VOVRStreamUpscale",
+    "inputs": {
+      "video_path": "cpu6.mp4",
+      "scale": "2x",
+      "device": "comfy_cuda",
+      "ram_budget_mib": 0,
+      "vram_budget_mib": 4096,
+      "tile_size": 512,
+      "overlap": 128,
+      "audio": "auto",
+      "reader": "standard"
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "events": [
+      "execution_start",
+      "execution_cached",
+      "execution_success"
+    ],
+    "cached_nodes": []
+  },
+  "temporal_windows": 2,
+  "tile_kv_reuses": 1,
+  "result_path_checked": true,
+  "input": {
+    "file": "input/cpu6.mp4",
+    "bytes": 2705,
+    "sha256": "f766a41ca7d9791d8ede42654ad00f44e5cee4067310b8c7f5c689d1e43b7192",
+    "codec": "h264",
+    "width": 48,
+    "height": 32,
+    "frames": 6,
+    "audio_tracks": 0,
+    "time_base": "1/30000",
+    "pts": [
+      0,
+      2002,
+      3003,
+      4004,
+      5005,
+      6006
+    ],
+    "end_pts": 7007
+  },
+  "output": {
+    "file": "output/vovr_stream/vovr_2x_f65378a9e54c.mp4",
+    "bytes": 10231,
+    "sha256": "598d930ddc0d40b3914a5223de47b4f7184ff1f3db2aebb29f0936ee442f771f",
+    "codec": "h264",
+    "width": 96,
+    "height": 64,
+    "frames": 6,
+    "audio_tracks": 0,
+    "time_base": "1/90000",
+    "pts": [
+      0,
+      6006,
+      9009,
+      12012,
+      15015,
+      18018
+    ],
+    "end_pts": 21021
+  },
+  "variable_frame_rate": true,
+  "maximum_pts_delta_ms": 0.0,
+  "end_delta_ms": 0.0
+}
