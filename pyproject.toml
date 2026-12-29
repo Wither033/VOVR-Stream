@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vovr-stream"
+version = "0.1.0a0"
+description = "File-to-file VOVR-Fast streaming inference with a ComfyUI integration"
+readme = "README.en.md"
+requires-python = ">=3.11"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "NOTICE.md", "vovr_stream/upstream/LICENSE", "vovr_stream/upstream/licenses/*.txt"]
+dependencies = ["torch>=2.5", "av>=19.0.1,<20", "numpy>=1.26", "psutil>=5.9", "safetensors>=0.5"]
+
+[tool.setuptools]
+packages = ["vovr_stream", "vovr_stream.upstream"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+vovr_stream = ["weights.json"]
+"vovr_stream.upstream" = ["release.json", "LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/*.txt"]

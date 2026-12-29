@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "state": {
+    "lastGroupid": 0,
+    "lastNodeId": 1,
+    "lastLinkId": 0,
+    "lastRerouteId": 0
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "type": "VOVRStreamUpscale",
+      "pos": [
+        130,
+        120
+      ],
+      "size": [
+        468,
+        370
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "video_path",
+          "type": "STRING",
+          "links": [],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VOVRStreamUpscale"
+      },
+      "widgets_values": [
+        "birds.mp4",
+        "2x",
+        "cpu",
+        0,
+        4608,
+        512,
+        128,
+        "auto",
+        "standard"
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        10,
+        20
+      ]
+    }
+  }
+}

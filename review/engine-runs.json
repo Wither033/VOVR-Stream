@@ -1,0 +1,149 @@
+{
+  "scope": "Prior VOVR-Fast engine runs before packaging. No ComfyUI execution. Both duration comparison inputs use native PyAV.",
+  "runs": [
+    {
+      "input": "short",
+      "reader": "standard",
+      "input_wh": [
+        256,
+        144
+      ],
+      "output_wh": [
+        512,
+        288
+      ],
+      "frames": 300,
+      "seconds": 10.01,
+      "tile_grid_hw": [
+        1,
+        1
+      ],
+      "state": "cuda",
+      "device": "cuda",
+      "peak_rss_mib": 1545.8,
+      "cuda_reserved_mib": 4076.0,
+      "latents": 76,
+      "windows": 38,
+      "kv_reuses": 37,
+      "outputs_before_eof": 279,
+      "max_reference_frames": 26,
+      "max_dino_range": 4,
+      "max_kv_latents": 2,
+      "mux_bytes_before_eof": 2365947,
+      "worst_video_pts_delta_ms": 0.0,
+      "aac_packets": 471,
+      "worst_audio_pts_dts_delta_ms": 0.0,
+      "decoded_audio_samples_per_channel": 481280,
+      "copied_payload_sha256": "e9c3b31f4be59407ac62c8cfe0bd64637d07db75bf28d679ff3ba60a9faf6d48",
+      "decoded_pcm_sha256": "fb96e2d4d88f5de185eb8e55c35566581e70ff6966bc3ee31734f7d37dd88a67"
+    },
+    {
+      "input": "short repeated 15 times",
+      "reader": "standard",
+      "input_wh": [
+        256,
+        144
+      ],
+      "output_wh": [
+        512,
+        288
+      ],
+      "frames": 4500,
+      "seconds": 150.15,
+      "tile_grid_hw": [
+        1,
+        1
+      ],
+      "state": "cuda",
+      "device": "cuda",
+      "peak_rss_mib": 1553.0,
+      "cuda_reserved_mib": 4076.0,
+      "latents": 1126,
+      "windows": 563,
+      "kv_reuses": 562,
+      "outputs_before_eof": 4479,
+      "max_reference_frames": 26,
+      "max_dino_range": 4,
+      "max_kv_latents": 2,
+      "mux_bytes_before_eof": 40767305,
+      "worst_video_pts_delta_ms": 0.0,
+      "aac_packets": 7040,
+      "worst_audio_pts_dts_delta_ms": 0.0,
+      "decoded_audio_samples_per_channel": 7207200,
+      "copied_payload_sha256": "43a9a8462ba40fdd1f925accaeac19fa2e1f32c7dab0b824321b6a189c539798",
+      "decoded_pcm_sha256": "5893448ef2dc02ce6a0c66b42bc55326272fa340931bcb77d69b84a7264f1d87"
+    },
+    {
+      "input": "separate HD input",
+      "reader": "standard",
+      "input_wh": [
+        960,
+        540
+      ],
+      "output_wh": [
+        1920,
+        1080
+      ],
+      "frames": 37,
+      "seconds": 1.2345666666666666,
+      "tile_grid_hw": [
+        3,
+        5
+      ],
+      "state": "cpu",
+      "device": "cuda",
+      "peak_rss_mib": 10611.8,
+      "cuda_reserved_mib": 4002.0,
+      "latents": 10,
+      "windows": 5,
+      "kv_reuses": 60,
+      "outputs_before_eof": 15,
+      "max_reference_frames": 26,
+      "max_dino_range": 4,
+      "max_kv_latents": 2,
+      "mux_bytes_before_eof": 0,
+      "worst_video_pts_delta_ms": 0.0,
+      "aac_packets": 59,
+      "worst_audio_pts_dts_delta_ms": 0.0,
+      "decoded_audio_samples_per_channel": 59280,
+      "copied_payload_sha256": "b4b42d0d5e128aae6d48a9d19b1b9e31d2a0ab2646d73f67c85df32064d95990",
+      "decoded_pcm_sha256": "20654e684f23d3258b89944c4d1655ccfd55dff4ca5cef81431ca714f4bbcde4"
+    },
+    {
+      "input": "short",
+      "reader": "mp4_cursor",
+      "input_wh": [
+        256,
+        144
+      ],
+      "output_wh": [
+        512,
+        288
+      ],
+      "frames": 300,
+      "seconds": 10.01,
+      "tile_grid_hw": [
+        1,
+        1
+      ],
+      "state": "cuda",
+      "device": "cuda",
+      "peak_rss_mib": 1541.9,
+      "cuda_reserved_mib": 4076.0,
+      "latents": 76,
+      "windows": 38,
+      "kv_reuses": 37,
+      "outputs_before_eof": 279,
+      "max_reference_frames": 26,
+      "max_dino_range": 4,
+      "max_kv_latents": 2,
+      "mux_bytes_before_eof": 2365947,
+      "worst_video_pts_delta_ms": 0.0,
+      "aac_packets": 471,
+      "worst_audio_pts_dts_delta_ms": 0.0,
+      "decoded_audio_samples_per_channel": 481280,
+      "copied_payload_sha256": "e9c3b31f4be59407ac62c8cfe0bd64637d07db75bf28d679ff3ba60a9faf6d48",
+      "decoded_pcm_sha256": "fb96e2d4d88f5de185eb8e55c35566581e70ff6966bc3ee31734f7d37dd88a67"
+    }
+  ]
+}

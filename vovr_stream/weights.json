@@ -1,0 +1,26 @@
+{
+  "repository": "suigintoudesu/VOVR-Fast-ComfyUI",
+  "revision": "12b7adf52243f209a98a4521a130ddbdb971bc1d",
+  "files": [
+    {
+      "path": "vae/tae_bi_ema.safetensors",
+      "size": 83086148,
+      "sha256": "5df151b617a31ea0ef53bacd62cae33e1e0909c93ce31df6e1b62c0b86494789"
+    },
+    {
+      "path": "vae/lrdec_4k_ema.safetensors",
+      "size": 110399424,
+      "sha256": "086363ebaa3892115459c7dd93efba074a0372d27cc65adde1910b5facffacdd"
+    },
+    {
+      "path": "clip_vision/dinov2_vitb14.safetensors",
+      "size": 173184888,
+      "sha256": "6b46ecb36dc43c662722a2366122d2749642e0acfb6742b04fea6754e2a08bde"
+    },
+    {
+      "path": "slmonker_dropin/bf16/vovr_dit_g02_2k_ema.safetensors",
+      "size": 2951174960,
+      "sha256": "f6f11a97a4c94204eaa03335b3c40e0e7a8952c3ca5672f3e06e9d44f74856a2"
+    }
+  ]
+}
