@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-labelledby="title desc">
+<title id="title">VOVR-Stream: continuous file-to-file inference</title><desc id="desc">Video decoding, rolling conditions, windowed model inference with history, and incremental encoding, with the audio track following the original timestamps.</desc>
+<rect width="1000" height="200" rx="14" fill="#101923"/>
+<g font-family="Arial, sans-serif">
+<text x="26" y="34" fill="#e8f1fa" font-size="16" font-weight="700" letter-spacing="1.2">CONTINUOUS VIDEO INFERENCE</text>
+<g fill="#1d2b3b" stroke="#38526a" stroke-width="1.4">
+<rect x="24" y="55" width="180" height="70" rx="9"/><rect x="228" y="55" width="180" height="70" rx="9"/><rect x="432" y="55" width="310" height="70" rx="9" fill="#183c43" stroke="#378c96"/><rect x="766" y="55" width="210" height="70" rx="9"/>
+</g>
+<g font-size="15" font-weight="700" fill="#eff6fc"><text x="38" y="81">Input video</text><text x="242" y="81">Rolling decoder</text><text x="446" y="81">VOVR-Fast</text><text x="780" y="81">Output MP4</text></g>
+<g font-size="12" fill="#afc5d8"><text x="38" y="104">File + timestamps</text><text x="242" y="104">Limited frame buffer</text><text x="446" y="104">Temporal windows · persistent K/V</text><text x="780" y="104">Incremental encoding</text></g>
+<g stroke="#72cbd0" fill="#72cbd0" stroke-width="2"><path d="M204 90h18"/><path d="M219 86l5 4-5 4"/><path d="M408 90h18"/><path d="M423 86l5 4-5 4"/><path d="M742 90h18"/><path d="M757 86l5 4-5 4"/></g>
+<path d="M114 126v32h757v-32" fill="none" stroke="#7194af" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="344" y="146" width="310" height="25" rx="12" fill="#101923"/>
+<text x="499" y="163" text-anchor="middle" fill="#b8cddd" font-size="12">Audio passthrough · original timing</text>
+</g></svg>

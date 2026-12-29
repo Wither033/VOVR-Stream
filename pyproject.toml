@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "vovr-stream"
 version = "0.1.0a0"
 description = "File-to-file VOVR-Fast streaming inference with a ComfyUI integration"
-readme = "README.en.md"
+readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT AND Apache-2.0"
 license-files = ["LICENSE", "NOTICE.md", "vovr_stream/upstream/LICENSE", "vovr_stream/upstream/licenses/*.txt"]
