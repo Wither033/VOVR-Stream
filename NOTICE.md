@@ -24,7 +24,7 @@ The [pinned safetensors conversion](https://huggingface.co/suigintoudesu/VOVR-Fa
 
 ## Sample video
 
-[**NOMO feeding** by auburn](https://commons.wikimedia.org/wiki/File:NOMO_feeding.webm) is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The included `examples/birds.mp4` is a scaled and transcoded excerpt. The long-run input repeated the same clip fifteen times. Only the short input is included.
+[**NOMO feeding** by auburn](https://commons.wikimedia.org/wiki/File:NOMO_feeding.webm) is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The included `examples/birds.mp4` is a scaled and transcoded excerpt. The long-run input repeated the same clip fifteen times. The short input video and two corresponding example frames are included. The restored frame is extracted from VOVR-Stream output.
 
 | File | SHA-256 |
 |---|---|
